@@ -17,3 +17,5 @@ Wanneer ik nieuwe mensen wil leren kennen, wil ik mensen kunnen liken op basis v
 1.	Optie om te kunnen liken of juist te skippen
 2.	Profiel kunnen aanmaken met een foto
 3.	Optie om te kunnen chatten met iemand waar ik een match mee heb
+
+## Wireframe
