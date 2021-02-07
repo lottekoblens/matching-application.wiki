@@ -19,3 +19,4 @@ Wanneer ik nieuwe mensen wil leren kennen, wil ik mensen kunnen liken op basis v
 3.	Optie om te kunnen chatten met iemand waar ik een match mee heb
 
 ## Wireframe
+![Wireframe](https://imgur.com/r6hk14B)
