@@ -24,3 +24,4 @@ Tevens verbeter je door Progressive enhancement ook de SEO. Je zorgt met PE er n
 
 ## Front-end: Codeplan
 
+![Codeplan](https://i.imgur.com/PkOJGjc.png)
