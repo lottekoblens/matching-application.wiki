@@ -21,3 +21,6 @@ Tevens verbeter je door Progressive enhancement ook de SEO. Je zorgt met PE er n
 - Veroude, S. (2015, 18 mei). Ontwikkelen met progressive enhancement · Fronteers. Geraadpleegd op 9 februari 2021, van https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
 - freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 9 februari 2021, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 - Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Geraadpleegd op 9 februari 2021, van https://en.wikipedia.org/wiki/Progressive_enhancement#:%7E:text=Progressive%20enhancement%20is%20a%20strategy,Internet%20connection%20of%20the%20user.
+
+## Front-end: Codeplan
+
