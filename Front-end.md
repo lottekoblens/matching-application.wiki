@@ -89,6 +89,6 @@ run();
 ```
 Het if code block is genest in de functie scope. Een cope in een andere scope wordt ook wel een **inner scope** genoemd. En de functie scope wordt hier dan de **outer scope** genoemd.
 
-Bronnen:
+**Bronnen:**
 - Pavlutin, D. (2020, 24 april). A Simple Explanation of Scope in JavaScript. Geraadpleegd op 22 februari 2021, van https://dmitripavlutin.com/javascript-scope/ 
 - Kondov, A. (2017, 18 mei). Understanding JavaScript: Scope | Hacker Noon. Geraadpleegd op 22 februari 2021, van https://hackernoon.com/understanding-javascript-scope-1d4a74adcdf5
