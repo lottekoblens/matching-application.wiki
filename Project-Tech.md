@@ -33,3 +33,18 @@ Ik ga gebruik maken van issues wanneer er een probleem is met mijn applicatie da
 - **Text Editor Settings:** Ik heb op dit moment nog niks verandert aan de settings, omdat ik nog niet iets ben tegengekomen wat ik wilde veranderen. Maar ik denk dat het wel handig kan zijn als je bijvoorbeeld een bepaalde key shortcut wilt aanpassen.
 - **Text Editors Extensions:** Extensions vind ik zelf erg handig om te gebruiken. Ze vereenvoudigen vaak dingen tijdens het coderen. Ik gebruik zelf bijvoorbeeld HTML Snippets, als ik dan '< div >' typ, krijg ik automatisch de closing tag '< /div >' erbij. 
 - **CLI's and configurations:** Ik heb de promp Spaceship geïnstalleerd, want ik vind dit zelf fijner werken in de terminal.
+
+## Linting
+**ESLint**
+
+ESLint is een tool voor het identificeren van en rapporteren over patronen in ECMAScript / JavaScript-code, met als doel de code consistenter te maken en bugs te vermijden. JavaScript is bijvoorbeeld best wel vatbaar voor ontwikkelaarsfouten. ESLint helpt dan bij het vinden van de problemen zodat de ontwikkelaar deze problemen kan oplossen. De ontwikkelaar kan zelf de linting-regels maken. 
+
+Bron: 
+- ESLint. (z.d.). About. Geraadpleegd op 22 februari 2021, van https://eslint.org/docs/about/
+
+**Prettier**
+
+Prettier kan het beste worden omschreven als een ‘eigenwijze code-formatter’, het formatteert je code en dat is alles.
+
+Bron: 
+- Prettier. (z.d.). What is Prettier? · Prettier. Geraadpleegd op 22 februari 2021, van https://prettier.io/docs/en/
