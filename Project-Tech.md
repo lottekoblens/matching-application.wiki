@@ -19,7 +19,7 @@ Wanneer ik nieuwe mensen wil leren kennen, wil ik mensen kunnen liken op basis v
 3.	Optie om te kunnen chatten met iemand waar ik een match mee heb
 
 ## Wireframe
-![Wireframe](https://i.imgur.com/8UaIzW3.png)
+![Wireframe](https://i.imgur.com/Qopn9wl.png)
 
 ## git strategy
 Ik ga gebruik maken van issues wanneer er een probleem is met mijn applicatie dat nog opgelost moet worden. Elk probleem of elke taak wordt in een apart issue gezet en de issue kan dan gesloten worden op het moment dat het probleem is opgelost of wanneer de taak is afgerond. In de terminal zal ik gebruik maken van git commit -m "message".
