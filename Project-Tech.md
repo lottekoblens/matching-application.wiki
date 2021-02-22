@@ -32,4 +32,4 @@ Ik ga gebruik maken van issues wanneer er een probleem is met mijn applicatie da
 - **Text Editors Themes:** Ik heb meerdere themes geprobeerd in Visual Studio Code, maar ik vind zelf Dark+ (default dark) het fijnst. Ik kan hierbij namelijk alles gewoon goed lezen.
 - **Text Editor Settings:** Ik heb op dit moment nog niks verandert aan de settings, omdat ik nog niet iets ben tegengekomen wat ik wilde veranderen. Maar ik denk dat het wel handig kan zijn als je bijvoorbeeld een bepaalde key shortcut wilt aanpassen.
 - **Text Editors Extensions:** Extensions vind ik zelf erg handig om te gebruiken. Ze vereenvoudigen vaak dingen tijdens het coderen. Ik gebruik zelf bijvoorbeeld HTML Snippets, als ik dan '< div >' typ, krijg ik automatisch de closing tag '< /div >' erbij. 
-- CLI's and configurations: Ik heb de promp Spaceship geïnstalleerd, want ik vind dit zelf fijner werken in de terminal.
+- **CLI's and configurations:** Ik heb de promp Spaceship geïnstalleerd, want ik vind dit zelf fijner werken in de terminal.
