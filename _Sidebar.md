@@ -1,1 +1,0 @@
-[Assignment 1](https://github.com/lottekoblens/matching-application/wiki/Front-end-Assignment-1)
