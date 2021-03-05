@@ -7,9 +7,6 @@
 ## Concept
 Mensen kunnen elkaar liken of juist skippen op basis van een leuke/gekke foto die is genomen met een McDonalds product die hij/zij het lekkerst vindt. Op deze manier kunnen ze mensen leren kennen die net zo gek zijn op hetzelfde McDonalds product als zij. Op deze manier kunnen er mooie vriendschappen ontstaan!
 
-## Wireframe
-![Wireframe](https://i.imgur.com/Qopn9wl.png)
-
 ## git strategy
 Ik ga gebruik maken van issues wanneer er een probleem is met mijn applicatie dat nog opgelost moet worden. Elk probleem of elke taak wordt in een apart issue gezet en de issue kan dan gesloten worden op het moment dat het probleem is opgelost of wanneer de taak is afgerond. In de terminal zal ik gebruik maken van git commit -m "message".
 
