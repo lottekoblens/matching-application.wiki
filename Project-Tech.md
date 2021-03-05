@@ -8,13 +8,6 @@
 ## Concept
 Mensen kunnen elkaar liken of juist skippen op basis van een leuke/gekke foto die is genomen met een McDonalds product die hij/zij het lekkerst vindt. Op deze manier kunnen ze mensen leren kennen die net zo gek zijn op hetzelfde McDonalds product als zij. Op deze manier kunnen er mooie vriendschappen ontstaan!
 
-## git strategy
-Ik ga gebruik maken van issues wanneer er een probleem is met mijn applicatie dat nog opgelost moet worden. Elk probleem of elke taak wordt in een apart issue gezet en de issue kan dan gesloten worden op het moment dat het probleem is opgelost of wanneer de taak is afgerond. In de terminal zal ik gebruik maken van git commit -m "message".
-
-### Geraadpleegde bronnen voor git strategy
-- Git. (z.d.). Git - git-commit Documentation. Geraadpleegd op 13 februari 2021, van https://git-scm.com/docs/git-commit
-- Beams, C. (2021, 27 januari). How to Write a Git Commit Message. Geraadpleegd op 13 februari 2021, van https://chris.beams.io/posts/git-commit/
-
 ## Development tooling
 - **Text Editors Themes:** Ik heb meerdere themes geprobeerd in Visual Studio Code, maar ik vind zelf Dark+ (default dark) het fijnst. Ik kan hierbij namelijk alles gewoon goed lezen.
 - **Text Editor Settings:** Ik heb op dit moment nog niks verandert aan de settings, omdat ik nog niet iets ben tegengekomen wat ik wilde veranderen. Maar ik denk dat het wel handig kan zijn als je bijvoorbeeld een bepaalde key shortcut wilt aanpassen.
