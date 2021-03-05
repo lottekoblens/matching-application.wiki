@@ -31,7 +31,7 @@ console.log(count); // 0
 ```
 Bij beide console.log komt er dus 0. Een codeblok creëert geen bereik voor var-variabelen, maar een functie-body wel. 
 
-Function scope: een functie in JavaScript definieert een scope voor variabelen die zijn gedeclareerd met var, let en const.
+**Function scope:** een functie in JavaScript definieert een scope voor variabelen die zijn gedeclareerd met var, let en const.
 ```
 function run() {
   // "run" function scope
