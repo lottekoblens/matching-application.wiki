@@ -1,7 +1,8 @@
 # Front-end
 
 ## Content
-[Progressive Enhancement](https://github.com/lottekoblens/matching-application/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
+* [Progressive Enhancement](https://github.com/lottekoblens/matching-application/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
+* [Scope/Hoisting](https://github.com/lottekoblens/matching-application/wiki/Front-end:-Scope-Hoisting)
 
 ## Front-end: Codeplan
 
