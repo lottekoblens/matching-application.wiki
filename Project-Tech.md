@@ -1,5 +1,8 @@
 # Project Tech
 
+## Content
+* 
+
 ## Concept
 Mensen kunnen elkaar liken of juist skippen op basis van een leuke/gekke foto die is genomen met een McDonalds product die hij/zij het lekkerst vindt. Op deze manier kunnen ze mensen leren kennen die net zo gek zijn op hetzelfde McDonalds product als zij. Op deze manier kunnen er mooie vriendschappen ontstaan!
 
