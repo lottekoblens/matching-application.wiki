@@ -1,6 +1,6 @@
 # Front-end
 
-## Content
+## Content for Assignment 1
 * [Progressive Enhancement](https://github.com/lottekoblens/matching-application/wiki/Front-end:-Progressive-Enhancement-Findings)
 * [Scope/Hoisting](https://github.com/lottekoblens/matching-application/wiki/Front-end:-Scope-and-Hoisting)
 * [Context](https://github.com/lottekoblens/matching-application/wiki/Front-end:-Context)
