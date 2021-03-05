@@ -7,11 +7,6 @@
 ## Concept
 Mensen kunnen elkaar liken of juist skippen op basis van een leuke/gekke foto die is genomen met een McDonalds product die hij/zij het lekkerst vindt. Op deze manier kunnen ze mensen leren kennen die net zo gek zijn op hetzelfde McDonalds product als zij. Op deze manier kunnen er mooie vriendschappen ontstaan!
 
-## Requirements list
-1.	Optie om te kunnen liken of juist te skippen
-2. Ik wil de mensen die ik heb geliked kunnen terugvinden.
-3. Als ik iemand heb geliked, wil ik diegene uit de lijst met mensen die ik geliked heb kunnen verwijderen. 
-
 ## Wireframe
 ![Wireframe](https://i.imgur.com/Qopn9wl.png)
 
