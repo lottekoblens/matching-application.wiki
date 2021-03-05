@@ -8,7 +8,7 @@
 - Alle inhoud zit in ‘dunne’, semantische opmaak 
 - Verbeterde lay-out wordt geleverd door CSS dat extern is gekoppeld 
 - Verbeterde enhancement wordt geleverd door extern gekoppelde JavaScript
- - Er wordt rekening gehouden met de voorkeuren van de webbrowser van de eindgebruiker
+- Er wordt rekening gehouden met de voorkeuren van de webbrowser van de eindgebruiker
 
 Progressive enhancement wordt op de volgende manier toegepast in de praktijk: voor een website wordt eerst alleen een basiservaring ontwikkelt die toegankelijk is voor alle browser. Hierbij wordt alleen gebruik gemaakt van HTML en CSS en niet van JavaScript. Wanneer de browser ‘modern’ is dan pas wordt de JavaScript ingeladen.
 
