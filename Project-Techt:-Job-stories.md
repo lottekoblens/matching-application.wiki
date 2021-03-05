@@ -7,3 +7,8 @@
 
 ## Gekozen Job Story
 Wanneer ik nieuwe mensen wil leren kennen, wil ik mensen kunnen liken op basis van een leuke/gekke foto met een McDonalds product die hij/zij het lekkerst vindt, zodat ik mensen kan ontmoeten die net zo gek zijn op de McDonalds als ik.
+
+## Requirements list
+1.	Optie om te kunnen liken of juist te skippen
+2. Ik wil de mensen die ik heb geliked kunnen terugvinden.
+3. Als ik iemand heb geliked, wil ik diegene uit de lijst met mensen die ik geliked heb kunnen verwijderen. 
