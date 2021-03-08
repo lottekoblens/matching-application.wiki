@@ -1,3 +1,3 @@
 ## Datastructuur
 
-![Datastructuur](https://i.imgur.com/MrOvGCk.png)
+![Datastructuur](https://i.imgur.com/MMDHok7.png)
