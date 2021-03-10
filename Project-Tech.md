@@ -1,7 +1,7 @@
 # Project Tech
 
 ## Content
-* [Job Stories](https://github.com/lottekoblens/matching-application/wiki/Project-Techt:-Job-stories)
+* [Job Stories](https://github.com/lottekoblens/matching-application/wiki/Project-Tech:-Job-stories)
 * [Vergelijkbare applicaties](https://github.com/lottekoblens/matching-application/wiki/Project-Tech:-Vergelijkbare-applicaties)
 * [Wireframe](https://github.com/lottekoblens/matching-application/wiki/Project-Tech:-Wireframe)
 * [Git strategy](https://github.com/lottekoblens/matching-application/wiki/Project-Tech:-Git-strategy)
