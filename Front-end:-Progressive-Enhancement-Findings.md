@@ -16,6 +16,8 @@ Tevens verbeter je door Progressive enhancement ook de SEO. Je zorgt met PE er n
 
 ## Progressive Enhancement in mijn applicatie:
 
+In mijn applicatie heb ik ook Progressive Enhancement toegepast. Wanneer de gebruiker alleen de html kan laden, dan staat er tekst op de buttons, zodat het voor de gebruiker nog steeds duidelijk is wat er gebeurt als er op de button geklikt wordt. En doordat ik de afbeeldingen heb opgeslagen met een bepaald formaat, worden deze ook in de juiste grootte op de pagina's getoond. Hierdoor is de applicatie ook goed te gebruiken wanneer alleen de html geladen wordt.
+
 **Alleen html:**
 
 ![Like pagina met alleen html](https://i.imgur.com/kTpNMgE.png)
