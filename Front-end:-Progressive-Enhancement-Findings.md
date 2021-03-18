@@ -17,7 +17,7 @@ Tevens verbeter je door Progressive enhancement ook de SEO. Je zorgt met PE er n
 Progressive Enhancement in mijn applicatie:
 
 Alleen html:
-![Homepagina met alleen html](static/images/html-home.png)
+![Homepagina met alleen html](public/images/html-home.png)
 
 **Bronnen:**
 - MDN Web Docs. (2020, 15 september). Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. Geraadpleegd op 9 februari 2021, van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
