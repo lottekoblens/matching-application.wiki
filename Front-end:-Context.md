@@ -2,7 +2,7 @@
 
 Context is altijd de waarde van het trefwoord **this**. This is een verwijzing naar het object dat de momenteel uitgevoerde code 'bezit' of de functie waar deze naar wordt gekeken.
 
-```
+```js
 var a = 20;
 function gx () {
     return this;
@@ -21,7 +21,7 @@ console.log(fy());
 // => 20
 ```
 This wordt dus bepaald door hoe een functie wordt aangeroepen. 
-```
+```js
 var o = {
   prop: 37,
   f: function() {
