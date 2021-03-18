@@ -14,10 +14,21 @@ Progressive enhancement wordt op de volgende manier toegepast in de praktijk: vo
 
 Tevens verbeter je door Progressive enhancement ook de SEO. Je zorgt met PE er namelijk voor dat de basisinhoud ook altijd toegankelijk is voor de spiders van de zoekmachines. Je voorkomt dat er dynamische content wordt getoond die de spider kan hinderen bij het crawlen van de inhoud van de webpagina.
 
-Progressive Enhancement in mijn applicatie:
+## Progressive Enhancement in mijn applicatie:
 
-Alleen html:
-![Homepagina met alleen html](public/images/html-home.png)
+**Alleen html:**
+
+![Like pagina met alleen html](https://i.imgur.com/kTpNMgE.png)
+![Homepagina met alleen html](https://i.imgur.com/kpsEVir.png)
+
+**Html + CSS:**
+
+![Homepagina met Html en CSS](https://i.imgur.com/zFjDsUS.png)
+![Like pagina met Html en CSS](https://i.imgur.com/MMLsNs1.png)
+
+**Html + CSS + JavaScript:**
+
+![Homepagina met Html, CSS en JavaScript](https://i.imgur.com/KnqOpEj.png)
 
 **Bronnen:**
 - MDN Web Docs. (2020, 15 september). Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. Geraadpleegd op 9 februari 2021, van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
