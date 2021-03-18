@@ -6,7 +6,7 @@ Closure is als het ware een combinatie van een functie die is gebundeld, samen m
 Om een closure te gebruiken moet je een functie in een andere functie definiëren en deze functie moet je dan returnen of doorgeven aan een andere functie. De inner function heeft dan toegang tot de variabelen van de outer function, ook nadat de outer function al is gereturnt.
 
 In JavaScript zijn closures het belangrijkste mechanisme dat men gebruikt om gegevensprivacy mogelijk te maken. Wanneer je namelijk closures gebruikt dan zitten ingelsoten variabelen alleen binnen de scope van de (outer) function. Hierdoor kunnen de gegevens niet van buitenaf verkregen worden. Voorbeeld:
-```
+```js
 function outer() {
    var b = 10;
    function inner() {
