@@ -5,6 +5,7 @@
 * [Scope](https://github.com/lottekoblens/matching-application/wiki/Front-end:-Scope)
 * [Context](https://github.com/lottekoblens/matching-application/wiki/Front-end:-Context)
 * [Closure](https://github.com/lottekoblens/matching-application/wiki/Front-end:-Closure)
+* [Hoisting](https://github.com/lottekoblens/matching-application/wiki/Front-end:-Hoisting)
 
 ## Front-end: Codeplan
 
