@@ -25,10 +25,31 @@ In mijn applicatie heb ik ook Progressive Enhancement toegepast. Wanneer de gebr
 
 **Html + CSS:**
 
+Wanneer de CSS wordt toegevoegd, hebben de buttons geen tekst meer maar krijgen deze een afbeelding. Ook zorg ik ervoor dat alles op de juiste positie gezet wordt en er mooier uitziet.
+
 ![Homepagina met Html en CSS](https://i.imgur.com/zFjDsUS.png)
 ![Like pagina met Html en CSS](https://i.imgur.com/MMLsNs1.png)
 
 **Html + CSS + JavaScript:**
+
+Met JavaScript heb ik ervoor gezorgd dat er een pop-up in beeld komt wanneer iemand op de like button klikt. Dat heb ik gedaan met onderstaande code. Wat er dus gebeurt is wanneer er op de like knop wordt geklikt dan wordt het formulier gesubmit en dan wordt de functie clickedLike() aangeroepen. Met de functie clickedLike() wordt er dan een class show toegevoegd en er wordt een window.setTimeout gebruikt. Dit houdt in dat na 8000ms de functie hidePopup() wordt aangeroepen. Met de functie hidePopup() wordt de class show dan weer verwijdert en zal de popup weer verdwijnen.
+
+```js
+testFormSubmit();
+
+function testFormSubmit() {
+  document.getElementById('like').addEventListener('submit', clickedLike);
+}
+
+function clickedLike() {
+  document.getElementById('LikedPopup').classList.add('show');
+  window.setTimeout(hidePopup, 8000);
+}
+
+function hidePopup() {
+  document.getElementById('LikedPopup').classList.remove('show');
+}
+```
 
 ![Homepagina met Html, CSS en JavaScript](https://i.imgur.com/KnqOpEj.png)
 
