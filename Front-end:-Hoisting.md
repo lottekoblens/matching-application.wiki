@@ -11,19 +11,22 @@ elem.innerHTML = x;                     
 var x; 
 ```
 Zoals in de code te zien is, wordt de var pas onderaan de code gedeclareerd, maar wordt er bovenaan al een waarde aan meegegeven. De variabele wordt pas gedeclareerd nadat het al gebruikt is. Dit wordt dus mogelijk door hoisting.
+
 Met let en const werkt het anders, ze worden als het ware wel naar de bovenkant van het blok verplaatst, maar ze worden nog niet geïnitialiseerd. 
 
 ```js
 fiets = “Driewieler”;
 let fiets;
 ```
-Wanneer we bovenstaande code uitvoeren, krijg je een resultaat ReferenceError. Met const werkt het ook niet:
+Wanneer we bovenstaande code uitvoeren, krijg je een resultaat ReferenceError. Hoisting werkt hier dus niet.
+
+Bij const gebeurt het volgende:
 
 ```js
 fiets = “Driewieler”; 
 const fiets;
 ```
-Wanneer deze code wordt gerund, vindt er een syntax error plaats waardoor de code simpelweg niet zal runnen.
+Wanneer deze code wordt gerund, vindt er een syntax error plaats waardoor de code simpelweg niet zal runnen. Bij const werkt hoisting dus ook niet.
 
 **Bronnen:**
 - MDN. (2021, 28 maart). Hoisting - Woordenlijst | MDN. Geraadpleegd op 29 maart 2021, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
