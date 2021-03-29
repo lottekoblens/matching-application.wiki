@@ -10,8 +10,7 @@ elem.innerHTML = x;                     
 
 var x; 
 ```
-Zoals in de code te zien is, wordt de var pas onderaan de code gedeclareerd, maar wordt er bovenaan al een waarde aan meegegeven. De variabele wordt pas gedeclareerd nadat het al gebruikt is. Dit is hoisting. 
-
+Zoals in de code te zien is, wordt de var pas onderaan de code gedeclareerd, maar wordt er bovenaan al een waarde aan meegegeven. De variabele wordt pas gedeclareerd nadat het al gebruikt is. Dit wordt dus mogelijk door hoisting.
 Met let en const werkt het anders, ze worden als het ware wel naar de bovenkant van het blok verplaatst, maar ze worden nog niet geïnitialiseerd. 
 
 ```js
