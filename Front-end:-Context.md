@@ -1,6 +1,6 @@
 **JS concept of Context**
 
-Bij context wordt het trefwoord **this** gebruikt. Wanneer je this in de console in je browser aanroept met console.log(this); dan krijg je het gehele window object terug. This is voor nu namelijk gebonden aan de window, aangezien window eigenlijk het startpunt is van elke code die we schrijven.
+Bij context wordt het trefwoord **this** gebruikt. Wanneer je this in de console in je browser aanroept met ```console.log(this);``` dan krijg je het gehele window object terug. This is voor nu namelijk gebonden aan de window, aangezien window eigenlijk het startpunt is van elke code die we schrijven.
 
 ![this window](https://i.imgur.com/6aSaBUB.png)
 
