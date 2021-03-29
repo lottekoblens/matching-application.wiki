@@ -21,7 +21,8 @@ let fiets;
 Wanneer we bovenstaande code uitvoeren, krijg je een resultaat ReferenceError. Met const werkt het ook niet:
 
 ```js
-fiets = “Driewieler”; const fiets;
+fiets = “Driewieler”; 
+const fiets;
 ```
 Wanneer deze code wordt gerund, vindt er een syntax error plaats waardoor de code simpelweg niet zal runnen.
 
